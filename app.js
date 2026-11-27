@@ -333,6 +333,31 @@ document.addEventListener('DOMContentLoaded', () => {
   // ==========================================================================
   
     const projectData = {
+    ntut_workshop: {
+      title: '北科大-光大沃課 課程宣傳設計',
+      category: 'Key Visual & Campaign Design',
+      image: 'assets/ntut_workshop_1.jpg',
+      context: '國立臺北科技大學研發處 (NTUT Office of R&D) Workshop 學習平台',
+      role: 'Visual & Digital Media Designer (Part-Time)',
+      tech: ['Photoshop', 'Illustrator', 'Key Visual', 'Social Media Layout', 'Campaign Branding'],
+      desc: '<strong>專案簡介 (Project Brief)</strong><br>' +
+            '本專案為服務於<strong>國立臺北科技大學研發處（NTUT Office of R&D）</strong>「光大沃課 (Workshop Learning Platform)」期間所執行的全系列校園工作坊與講座之視覺行銷推廣設計。<br><br>' +
+            '<strong>設計範疇與跨領域主題 (Multidisciplinary Visual Identity)</strong><br>' +
+            '針對科技、設計、AI、手作工藝、生活美學與體育自我成長等多個跨領域賽道，量身打造各具特色且風格鮮明的主視覺海報與社群宣傳素材：<br>' +
+            '• <strong>AI 與新興科技 (Tech & AI Track)</strong>：涵蓋「VIBE CODING: AI 軟體開發實務」、「AI 工具應用與基礎落地實作」、「AutoCAD 2D / 3D 基礎檢定考題解析」，運用霓虹光效、賽博科技感與精密網格強化技術前沿氛圍。<br>' +
+            '• <strong>手作工藝與永續生活 (Craft & Sustainability Track)</strong>：包含「手感永續 - 環保皮革杯套創作課程」、「五感療癒 - 天然精油調香課程」、「針尖微美學 - 刺繡耳環工藝課程」、「疊蓆歲月 - 榻榻米手作杯墊」、「繾綣漆染 - 水色流轉扇面工藝」、「空間敘事 - 肌理畫創作」，以手作質感、大地色系與溫暖插畫呈現手感溫度。<br>' +
+            '• <strong>自我成長與文化探索 (Culture & Wellness Track)</strong>：包含「旅人地圖 - 日本自助攻略課程」、「走進日本 - 日文會話課程」、「韓流來襲 - 生活韓語入門」、「做自己的保鏢！日常防身術講座」、「身體律動 - 拳擊有氧」、「脈絡覺察 - 經絡穴位自療」、「告別月光森林 - 理財練習生出道計畫」等多元豐富系列。<br><br>' +
+            '<strong>設計策略與成果 (Strategy & Outcome)</strong><br>' +
+            '• <strong>多通路規格適配</strong>：每一主題皆統一輸出橫幅看板（16:9）與社群正方形貼文（1:1）兩種規格，靈活適配校內電視牆、實體海報機、Facebook/Instagram 社群公告等多場景。<br>' +
+            '• <strong>模組化範本建立</strong>：確立清晰易讀的講師、時間、地點、報名方式與主辦單位識別等資訊階層，大幅縮短多檔活動推廣週期的製作時間，有效提升活動曝光度與學生報名參與率。',
+      gallery: [
+        { src: 'assets/ntut_workshop_1.jpg', title: '01 / 旅遊、五感香氛、拳擊運動與永續皮革系列', desc: '日本自助旅遊攻略、天然精油調香課程、拳擊有氧運動與環保皮革杯套創作之雙規格宣傳海報設計。' },
+        { src: 'assets/ntut_workshop_2.jpg', title: '02 / AI 程式開發、生成式 AI 工具、韓語與刺繡工藝系列', desc: 'VIBE CODING 軟體開發實務、AI 工具落地應用、生活韓語入門與刺繡耳環工藝課程之橫幅與社群貼文版面。' },
+        { src: 'assets/ntut_workshop_3.jpg', title: '03 / 經絡穴位、日常防身術、榻榻米杯墊與漆染工藝系列', desc: '經絡自療講座、防身術講座、日式榻榻米手作杯墊與水色流轉扇面漆染之視覺形象設計。' },
+        { src: 'assets/ntut_workshop_4.jpg', title: '04 / AutoCAD 2D/3D 檢定考題解析、日文會話與永生花系列', desc: 'AutoCAD 檢定解析（科技紅/藍系視覺）、日文會話課（櫻花和風美學）與一朵不凋的浪漫永生花課程。' },
+        { src: 'assets/ntut_workshop_5.jpg', title: '05 / 魔方特訓、金屬編織工藝、肌理畫創作與理財企劃系列', desc: '魔方技巧裁判講師特訓、金屬編織飾品手作、空間敘事肌理畫創作與理財練習生出道計畫主視覺。' }
+      ]
+    },
     tax_redesign: {
       title: '台中市地方稅務局網站重設',
       category: 'UI/UX Redesign',
