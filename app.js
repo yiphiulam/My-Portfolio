@@ -464,7 +464,7 @@ document.addEventListener('DOMContentLoaded', () => {
     marketing_ads: {
       title: 'Facebook 廣告與行銷數據分析',
       category: 'Digital Marketing',
-      image: 'assets/marketing_ads_new.png',
+      image: 'assets/marketing_ads_visual_designs.jpg',
       context: '品牌社群投放與成效優化專案',
       role: 'Marketing Analyst & Designer',
       tech: ['Facebook Ads Manager', 'A/B Testing', 'Ad Design', 'Data Analytics'],
